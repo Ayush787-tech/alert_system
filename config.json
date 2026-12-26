@@ -53,8 +53,8 @@
     ]
   },
   "rss_feeds": [
-    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/12310199028766137667 Google Alert - ("backend intern" OR "software engineer intern" OR "sde intern") ("India" OR "Remote") (site:boards.greenhouse.io OR site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:apply.workable.com)",
-    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/3210312922351034709 Google Alert - ("backend intern" OR "backend developer intern") ("typescript" OR "node" OR "java" OR "c++" OR "redis" OR "kafka" OR "docker") ("India" OR "Remote")",
-    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/1183876997980096830 Google Alert - ("backend internship" OR "engineering intern") ("India" OR "Remote") (site:wellfound.com OR site:ycombinator.com/companies OR site:instahyre.com)"
+    "https://www.google.com/alerts/feeds/12744644803209877322/1183876997980096830",
+    "https://www.google.com/alerts/feeds/12744644803209877322/12310199028766137667",
+    "https://www.google.com/alerts/feeds/12744644803209877322/3210312922351034709"
   ]
 }
