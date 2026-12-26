@@ -1,1 +1,60 @@
-
+{
+  "locations": [
+    "india", "remote", "anywhere", "worldwide", "global", "apac",
+    "bengaluru", "bangalore", "hyderabad", "pune", "gurgaon", "gurugram",
+    "noida", "delhi", "ncr", "mumbai", "chennai", "kolkata", "jaipur", "ahmedabad"
+  ],
+  "exclude_locations": [
+    "us only", "usa only", "united states only", "u.s. only",
+    "canada only", "uk only", "eu only", "europe only",
+    "remote - us", "remote (us)", "remote, us", "latam only"
+  ],
+  "level_keywords": [
+    "intern", "internship", "interns", "trainee", "apprentice", "co-op"
+  ],
+  "role_keywords": [
+    "backend", "back-end", "back end", "software", "sde", "swe",
+    "engineer", "developer", "systems", "platform", "infrastructure",
+    "distributed", "api", "fullstack", "full-stack", "full stack"
+  ],
+  "core_stack": [
+    "typescript", "javascript", "node", "nodejs", "node.js",
+    "java", "c++", "cpp", "redis", "kafka", "docker"
+  ],
+  "extra_stack": [
+    "postgres", "postgresql", "mysql", "mongodb", "sql",
+    "kubernetes", "k8s", "aws", "gcp", "microservices",
+    "grpc", "graphql", "rest", "git", "github", "linux",
+    "spring", "express", "nestjs", "go", "golang", "python"
+  ],
+  "exclude_title_keywords": [
+    "senior", "sr.", "staff", "principal", "lead", "manager",
+    "director", "head of", "architect", "vp", "sales", "marketing",
+    "hr", "human resource", "recruiter", "talent", "finance",
+    "accountant", "legal", "design", "ui/ux", "ux", "graphic",
+    "content", "social media", "business development", "operations",
+    "customer support", "product manager", "analyst - business"
+  ],
+  "ats_boards": {
+    "greenhouse": [
+      "stripe", "databricks", "gitlab", "cloudflare", "coinbase",
+      "figma", "mongodb", "twilio", "postman", "browserstack",
+      "razorpay", "rubrik", "harness", "airtable", "discord",
+      "duolingo", "scaleai", "brex", "gusto", "groww", "phonepe"
+    ],
+    "lever": [
+      "plaid", "palantir", "cred", "meesho", "wealthfront",
+      "zoox", "paytm", "atlassian", "spotify"
+    ],
+    "ashby": [
+      "ramp", "linear", "notion", "vercel", "supabase",
+      "openai", "anthropic", "replit", "perplexity", "posthog",
+      "resend", "cohere", "elevenlabs"
+    ]
+  },
+  "rss_feeds": [
+    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/12310199028766137667 Google Alert - ("backend intern" OR "software engineer intern" OR "sde intern") ("India" OR "Remote") (site:boards.greenhouse.io OR site:jobs.lever.co OR site:jobs.ashbyhq.com OR site:apply.workable.com)",
+    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/3210312922351034709 Google Alert - ("backend intern" OR "backend developer intern") ("typescript" OR "node" OR "java" OR "c++" OR "redis" OR "kafka" OR "docker") ("India" OR "Remote")",
+    "tag:google.com,2005:reader/user/12744644803209877322/state/com.google/alerts/1183876997980096830 Google Alert - ("backend internship" OR "engineering intern") ("India" OR "Remote") (site:wellfound.com OR site:ycombinator.com/companies OR site:instahyre.com)"
+  ]
+}
