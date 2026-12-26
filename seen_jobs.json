@@ -1,6 +1,12 @@
 {
-  "initialized": false,
+  "initialized": true,
   "telegraph_token": "",
-  "seen_ids": {},
+  "seen_ids": {
+    "4b3d615caa7a5674": "2026-12-26",
+    "13f543c0f5704145": "2026-12-26",
+    "b0cce769950145d5": "2026-12-26",
+    "5aefa0190b821637": "2026-12-26",
+    "3811ff1dc6b64789": "2026-12-26"
+  },
   "today_jobs": []
 }
