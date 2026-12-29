@@ -12,20 +12,5 @@
     "185996abc2331d03": "2026-12-28",
     "6a807730308c3527": "2026-12-29"
   },
-  "today_jobs": [
-    {
-      "id": "6a807730308c3527",
-      "title": "Backend Developer Intern (AGENTIC AI) Job in BARIFLO CYBERNETICS PRIVATE ...",
-      "company": "Shine",
-      "location": "India / Remote (via Alert)",
-      "url": "https://www.shine.com/jobs/backend-developer-intern-agentic-ai/bariflo-cybernetics-private-limited/20485555",
-      "source": "Google Alert",
-      "matched_stack": [
-        "Java",
-        "Python"
-      ],
-      "core_hits": 1,
-      "high_match": true
-    }
-  ]
+  "today_jobs": []
 }
