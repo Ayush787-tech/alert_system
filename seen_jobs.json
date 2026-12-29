@@ -11,55 +11,5 @@
     "03734441ac27c393": "2026-12-28",
     "185996abc2331d03": "2026-12-28"
   },
-  "today_jobs": [
-    {
-      "id": "004ad13a2c2e3265",
-      "title": "Backend Developer Intern (Node.js) - Hirify",
-      "company": "Hirify",
-      "location": "India / Remote (via Alert)",
-      "url": "https://hirify.me/jobs/1675586-backend-developer-intern-nodejs",
-      "source": "Google Alert",
-      "matched_stack": [
-        "Typescript",
-        "Javascript",
-        "Node.js",
-        "Java",
-        "Python"
-      ],
-      "core_hits": 5,
-      "high_match": true
-    },
-    {
-      "id": "03734441ac27c393",
-      "title": "Backend Developer Intern with 0 - 1 Years of Experience at thinknovaa pvt. ltd. in India",
-      "company": "Foundit",
-      "location": "India / Remote (via Alert)",
-      "url": "https://www.foundit.in/job/backend-developer-intern-thinknovaa-pvt-ltd-india-70463250",
-      "source": "Google Alert",
-      "matched_stack": [
-        "Java",
-        "Redis",
-        "Kafka",
-        "Docker",
-        "Postgresql",
-        "Sql"
-      ],
-      "core_hits": 4,
-      "high_match": true
-    },
-    {
-      "id": "185996abc2331d03",
-      "title": "Remote Java Backend Developer Intern — Spring Boot & APIs | United States - JobLeads",
-      "company": "Jobleads",
-      "location": "India / Remote (via Alert)",
-      "url": "https://www.jobleads.com/us/job/remote-java-backend-developer-intern-spring-boot-apis--united-states--eb3afdf17b5a085cafc379ab794dc9496",
-      "source": "Google Alert",
-      "matched_stack": [
-        "Java",
-        "Spring"
-      ],
-      "core_hits": 1,
-      "high_match": true
-    }
-  ]
+  "today_jobs": []
 }
