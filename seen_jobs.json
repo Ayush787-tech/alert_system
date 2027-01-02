@@ -10,7 +10,69 @@
     "004ad13a2c2e3265": "2026-12-28",
     "03734441ac27c393": "2026-12-28",
     "185996abc2331d03": "2026-12-28",
-    "6a807730308c3527": "2026-12-29"
+    "6a807730308c3527": "2026-12-29",
+    "1615977b2c5d2946": "2027-01-02",
+    "7d348c771cfcd354": "2027-01-02",
+    "a3e8062adc73a6f0": "2027-01-02",
+    "28820e64d33cd8d1": "2027-01-02"
   },
-  "today_jobs": []
+  "today_jobs": [
+    {
+      "id": "7d348c771cfcd354",
+      "title": "Remote Backend Developer Intern at ThinkNovaa Pvt. Ltd. - DevsUnite",
+      "company": "Devsunite",
+      "location": "India / Remote (via Alert)",
+      "url": "https://devsunite.com/jobs/thinknovaa-pvt-ltd-backend-developer-intern-india-jan2027-099e3d",
+      "source": "Google Alert",
+      "matched_stack": [
+        "Node.js",
+        "Java",
+        "Express",
+        "Python"
+      ],
+      "core_hits": 3,
+      "high_match": true
+    },
+    {
+      "id": "28820e64d33cd8d1",
+      "title": "Remote Backend Developer Intern at SunsysTechsol Pvt. Ltd. - DevsUnite",
+      "company": "Devsunite",
+      "location": "India / Remote (via Alert)",
+      "url": "https://devsunite.com/jobs/sunsystechsol-pvt-ltd-backend-developer-intern-india-jan2027-afd302",
+      "source": "Google Alert",
+      "matched_stack": [
+        "Node.js",
+        "Java"
+      ],
+      "core_hits": 3,
+      "high_match": true
+    },
+    {
+      "id": "1615977b2c5d2946",
+      "title": "Java Backend Intern at Atomity | HiredCamp",
+      "company": "Hiredcamp",
+      "location": "India / Remote (via Alert)",
+      "url": "https://hiredcamp.com/referrals/atomity-java-backend-intern",
+      "source": "Google Alert",
+      "matched_stack": [
+        "Java",
+        "Docker"
+      ],
+      "core_hits": 2,
+      "high_match": true
+    },
+    {
+      "id": "a3e8062adc73a6f0",
+      "title": "Backend Developer Intern at Clavrit – Remote - Carrerlift",
+      "company": "Carrerlift",
+      "location": "India / Remote (via Alert)",
+      "url": "https://www.carrerlift.in/jobs/clavrit-backend-developer-intern-remote-c26329a2",
+      "source": "Google Alert",
+      "matched_stack": [
+        "Java"
+      ],
+      "core_hits": 1,
+      "high_match": true
+    }
+  ]
 }
